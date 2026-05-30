@@ -1,0 +1,19 @@
+ticker,news_count,sentiment_score,positive_news_count,negative_news_count,latest_headline
+RELIANCE.NS,10,0.0,2,2,"How The Story On Reliance Industries (NSEI:RELIANCE) Is Shifting Around A ₹1,696 Fair Value"
+TCS.NS,10,-0.1,1,2,Rezolve AI TCS Alliance Puts Growth Ambitions Against Valuation Concerns
+INFY.NS,10,0.0,3,3,"DXC and Grid Dynamics Stocks Trade Up, What You Need To Know"
+HDFCBANK.NS,10,0.0,3,3,Asian Equities Traded in the US as American Depositary Receipts Lower in Monday Trading
+ICICIBANK.NS,10,0.6,6,0,Indian firms turn to floating-rate debt as interest rate hikes loom
+ITC.NS,2,0.0,0,0,British American Tobacco plans to offload stake in India's ITC Hotels
+LT.NS,10,0.4,4,0,LTM bids $186m for Randstad’s tech services in Europe and Australia
+SBIN.NS,10,0.2,3,1,Manba Finance Ltd (NSE:MANBA) Q4 2026 Earnings Call Highlights: Strong Profit Growth and ...
+KOTAKBANK.NS,10,0.2,3,1,Kotak Mahindra Bank weighs Deutsche Bank retail unit
+HINDUNILVR.NS,10,0.5,5,0,"Unilever's India unit hikes prices, cuts costs to offset war-led strain; Q4 profit up"
+ASIANPAINT.NS,10,0.6,6,0,Berger Paints India's quarterly profit surges on strong volume growth
+BAJFINANCE.NS,10,0.55,7,1,"Indian non-bank lenders plan $1.6 billion in debt sales as yields decline, bankers say"
+WIPRO.NS,10,-0.2,0,2,U.S. Secretary of State Rubio lands in India to repair strained strategic ties
+ULTRACEMCO.NS,10,0.4,6,2,India's Grasim Industries quarterly loss narrows as core businesses strengthen
+MARUTI.NS,10,0.4,4,0,"India's Mahindra expects mid‑to‑high teens SUV growth, beats quarterly forecasts"
+TITAN.NS,8,0.625,5,0,India Jewelry Stocks Lose 12% as Modi Targets $72 Billion In Gold Imports
+POWERGRID.NS,7,0.33333333333333337,3,0,GE Vernova to Modernize a Key High-Voltage Power Transmission Link in India
+NTPC.NS,10,0.23333333333333334,4,1,NTPC Ltd (BOM:532555) Q4 2026 Earnings Call Highlights: Profit Surge Amid Revenue Dip
